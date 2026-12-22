@@ -1,0 +1,1 @@
+First release: daily verse widget, dark mode and morning notification.

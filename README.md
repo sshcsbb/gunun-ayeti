@@ -29,7 +29,7 @@ Android ana ekranı için Kur'an-ı Kerim widget'ı. Her gün kısa bir ayeti Ar
 
 İstediği iki izin var: bildirim göstermek ve telefon yeniden başlayınca sabah bildirimini tekrar kurmak.
 
-Android 8.0 ve üstü gerekir. Sürüm 0.2.0; sanal telefonda (Android 16) denendi, mağazalarda henüz yok.
+Android 8.0 ve üstü gerekir. APK'yı [Releases](https://github.com/sshcsbb/gunun-ayeti/releases) sayfasından indirebilirsiniz; uygulama mağazalarda henüz yok. Sürüm 0.2.0, sanal telefonda (Android 16) denendi.
 
 ### Çeviri (meal) nereden alındı?
 
@@ -139,7 +139,7 @@ Kod [GPL-3.0](LICENSE) (ya da sonraki sürümü) ile lisanslıdır: kullanabilir
 
 It asks for two permissions: to show notifications, and to set the morning notification again after the phone restarts.
 
-Requires Android 8.0 or later. Version 0.2.0 has been tested on an emulator (Android 16) and is not in any app store yet.
+Requires Android 8.0 or later. You can download the APK from the [Releases](https://github.com/sshcsbb/gunun-ayeti/releases) page; the app is not in any app store yet. Version 0.2.0 has been tested on an emulator (Android 16).
 
 ### Sources
 

@@ -1,0 +1,16 @@
+Günün Ayeti ("Verse of the Day") shows one short Quran verse a day on your home screen, in Arabic with its Turkish translation and its surah and verse number. It is fully offline, ad-free and non-profit. The interface is in Turkish.
+
+<b>Features</b>
+
+* Resizable home screen widget
+* Dark mode: light, dark, or follow the phone's setting
+* One notification a day at 9:00 AM (can be turned off)
+* Browse and share the verses of previous days
+* No internet permission, no ads, no tracking
+
+<b>Texts</b>
+
+* Turkish translation: Elmalılı Muhammed Hamdi Yazır (1878-1942), Hak Dini Kur'an Dili. This is his original wording, so its language and spelling are old-fashioned.
+* Arabic text: Tanzil Project (tanzil.net), CC BY 3.0
+
+The app contains 70 verses and starts again when the list ends. The code was written with Claude, Anthropic's AI. The verses and their translation were not written by AI; they were copied unchanged from their sources.

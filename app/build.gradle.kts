@@ -6,7 +6,7 @@ android {
 
     defaultConfig {
         // DİKKAT: Mağazada yayınlandıktan sonra bu kimlik bir daha değiştirilemez.
-        applicationId = "org.gununayeti.widget"
+        applicationId = "io.github.sshcsbb.gununayeti"
         minSdk = 26
         targetSdk = 36
         versionCode = 2
@@ -14,6 +14,8 @@ android {
     }
     buildTypes {
         release {
+            // Aynı kaynaktan hep aynı APK çıksın (F-Droid tekrarlanabilir derleme)
+            vcsInfo.include = false
             isMinifyEnabled = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
         }

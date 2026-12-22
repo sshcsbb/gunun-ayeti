@@ -1,0 +1,16 @@
+Günün Ayeti, ana ekranında her gün kısa bir ayeti Arapçası, meali ve sure/ayet numarasıyla gösterir. Tamamen çevrimdışı ve reklamsızdır, kâr amacı gütmez.
+
+<b>Özellikler</b>
+
+* Boyutlandırılabilir ana ekran widget'ı
+* Koyu mod: açık, koyu ya da telefonun ayarına uyan görünüm
+* Her sabah 09.00'da günde bir bildirim (kapatılabilir)
+* Önceki günlerin ayetlerine bakma ve paylaşma
+* İnternet izni yoktur; reklam ve takip yoktur
+
+<b>Metinler</b>
+
+* Meal: Elmalılı Muhammed Hamdi Yazır (1878-1942), Hak Dini Kur'an Dili. Sadeleştirilmemiş asıl metin olduğu için dili ve yazımı eskidir.
+* Arapça metin: Tanzil Project (tanzil.net), CC BY 3.0
+
+Uygulamada 70 ayet vardır; liste bitince başa döner. Kod, Anthropic'in yapay zekâsı Claude ile yazıldı. Ayet ve meal metinleri yapay zekâ tarafından yazılmadı, kaynaklarından değiştirilmeden kopyalandı.
