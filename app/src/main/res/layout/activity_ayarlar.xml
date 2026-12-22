@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/kok"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/ayarlar"
+                android:textColor="@color/arapca"
+                android:textSize="26sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:text="@string/gorunum"
+                android:textColor="@color/vurgu"
+                android:textSize="14sp" />
+
+            <RadioGroup
+                android:id="@+id/gorunum"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/gorunum_sistem"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="@string/gorunum_sistem"
+                android:textColor="@color/metin"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:id="@+id/gorunum_acik"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="@string/gorunum_acik"
+                android:textColor="@color/metin"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:id="@+id/gorunum_koyu"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="@string/gorunum_koyu"
+                android:textColor="@color/metin"
+                android:textSize="16sp" />
+            </RadioGroup>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/gorunum_not"
+                android:textColor="@color/metin"
+                android:textSize="13sp" />
+
+            <Switch
+                android:id="@+id/bildirim"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:minHeight="48dp"
+                android:text="@string/bildirim"
+                android:textColor="@color/metin"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/bildirim_not"
+                android:textColor="@color/metin"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/geri"
+                style="@android:style/Widget.Material.Button.Borderless.Colored"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:background="@drawable/widget_zemin"
+                android:text="@string/geri"
+                android:textAllCaps="false" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Günün Ayeti</string>
+    <string name="widget_aciklama">Ana ekranında her gün bir ayet ve meali</string>
+    <string name="onceki">‹ Önceki gün</string>
+    <string name="sonraki">Sonraki gün ›</string>
+    <string name="paylas">Paylaş</string>
+    <string name="widget_ekle">Ana ekrana widget ekle</string>
+    <string name="elle_ekle">Ana ekranda boş yere uzun basıp Widget\'lar bölümünden Günün Ayeti\'ni ekleyin.</string>
+    <string name="kaynak">Arapça metin: Tanzil Project (tanzil.net), CC BY 3.0\nMeal: Elmalılı M. Hamdi Yazır, Hak Dini Kur\'an Dili (asıl metin)</string>
+    <string name="onizleme_arapca" translatable="false">إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا</string>
+    <string name="onizleme_meal" translatable="false">Evet o zorlukla beraber bir kolaylık var</string>
+    <string name="onizleme_kunye" translatable="false">İnşirâh, 94:6</string>
+    <string name="ayarlar">Ayarlar</string>
+    <string name="geri">Geri</string>
+    <string name="gorunum">Görünüm</string>
+    <string name="gorunum_sistem">Telefonun ayarına uy</string>
+    <string name="gorunum_acik">Açık</string>
+    <string name="gorunum_koyu">Koyu</string>
+    <string name="gorunum_not">Widget da aynı görünümü kullanır.</string>
+    <string name="kanal">Günün ayeti</string>
+    <string name="bildirim">Her sabah 09.00\'da bildirim</string>
+    <string name="bildirim_not">Günde bir kez, günün ayeti. Telefon uykudaysa biraz gecikebilir.</string>
+</resources>

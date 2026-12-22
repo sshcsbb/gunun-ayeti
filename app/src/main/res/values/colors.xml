@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ikon_zemin">#0F4C3A</color>
+    <color name="acik_zemin">#FBF7EC</color>
+    <color name="acik_kenar">#D9C99A</color>
+    <color name="acik_arapca">#0F4C3A</color>
+    <color name="acik_metin">#2B2B26</color>
+    <color name="acik_vurgu">#7E5F14</color>
+    <color name="koyu_zemin">#10231D</color>
+    <color name="koyu_kenar">#3C5A4C</color>
+    <color name="koyu_arapca">#F0DFAE</color>
+    <color name="koyu_metin">#E8E6DD</color>
+    <color name="koyu_vurgu">#D9B65A</color>
+    <color name="zemin">@color/acik_zemin</color>
+    <color name="kenar">@color/acik_kenar</color>
+    <color name="arapca">@color/acik_arapca</color>
+    <color name="metin">@color/acik_metin</color>
+    <color name="vurgu">@color/acik_vurgu</color>
+</resources>

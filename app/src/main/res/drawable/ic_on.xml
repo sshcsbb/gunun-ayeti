@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Açık kitap ve hilal -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FBF7EC"
+        android:pathData="M52.5,56 C46,51 38,50 30,51 L30,73 C38,72 46,73 52.5,78 Z" />
+    <path android:fillColor="#FBF7EC"
+        android:pathData="M55.5,56 C62,51 70,50 78,51 L78,73 C70,72 62,73 55.5,78 Z" />
+    <path android:fillColor="#D9B65A"
+        android:pathData="M59,30 A9,9 0 1,0 59,46 A7,7 0 1,1 59,30 Z" />
+</vector>

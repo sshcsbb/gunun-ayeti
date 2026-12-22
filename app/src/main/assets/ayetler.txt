@@ -1,0 +1,103 @@
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Uthmani, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+# Elmalılı Muhammed Hamdi Yazır (1878-1942), Hak Dini Kur'an Dili, ilk baskı 1935-1939.
+# Mealin ASIL (sadeleştirilmemiş) metni, eski yazımıyla. Tam meal değildir.
+# Metin: kuranmeali.com "Elmalılı Meali (Orijinal)". Yalnızca, harfleri Türkiye Yazma
+# Eserler Kurumu'nun tenkitli neşriyle tutan ayetler alındı (eski/yeni imlâ farkları
+# ve noktalama dışında). Tutmayan ayet düzeltilmedi, alınmadı. Metni elle değiştirmeyin.
+Kamer|54|17|وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ|Şanım namına Kur'anı müyesser de kıldık düşünmek için, fakat düşünen mi var?
+İsrâ|17|82|وَنُنَزِّلُ مِنَ ٱلْقُرْءَانِ مَا هُوَ شِفَآءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارًا|Biz de Kur'andan peyderpey öylesini indiririz ki mü'minler için o bir şifâ ve bir rahmettir, zalimlerin ise ancak hasarını artırır
+Kevser|108|2|فَصَلِّ لِرَبِّكَ وَٱنْحَرْ|Sen de Rabbın için namaz kıl ve kurban kesiver
+İnşirâh|94|6|إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا|Evet o zorlukla beraber bir kolaylık var
+Hicr|15|98|فَسَبِّحْ بِحَمْدِ رَبِّكَ وَكُن مِّنَ ٱلسَّٰجِدِينَ|O halde Rabbına hamdile tesbih et ve secdekârlardan ol
+Bakara|2|45|وَٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلْخَٰشِعِينَ|bir de sabır ile salât ile yardım isteyin, gerçi bu ağır gelir, fakat saygılı kimselere değil
+Rahmân|55|60|هَلْ جَزَآءُ ٱلْإِحْسَٰنِ إِلَّا ٱلْإِحْسَٰنُ|İhsânın cezâsı elbette ihsân
+Ankebût|29|5|مَن كَانَ يَرْجُوا۟ لِقَآءَ ٱللَّهِ فَإِنَّ أَجَلَ ٱللَّهِ لَـَٔاتٍ وَهُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ|Her kim Allaha irmek arzu ederse elbette Allahın ta'yin ettiği ecel, muhakkak gelecektir ve o, işitir bilir
+Nahl|16|128|إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَوا۟ وَّٱلَّذِينَ هُم مُّحْسِنُونَ|zira muhakkak ki Allah iyi korunanlar ve hep güzellik yapanlarla beraberdir
+Lokmân|31|17|يَٰبُنَىَّ أَقِمِ ٱلصَّلَوٰةَ وَأْمُرْ بِٱلْمَعْرُوفِ وَٱنْهَ عَنِ ٱلْمُنكَرِ وَٱصْبِرْ عَلَىٰ مَآ أَصَابَكَ إِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ|Yavrum! namazı kıl, ma'rufu emir ve münkerden nehiy ve başına gelene sabr et, çünkü bunlar azmolunacak işlerdendir
+Hûd|11|115|وَٱصْبِرْ فَإِنَّ ٱللَّهَ لَا يُضِيعُ أَجْرَ ٱلْمُحْسِنِينَ|Ve sabr et zira Allah muhsinlerin ecrini zayi' etmez
+Fussilet|41|46|مَّنْ عَمِلَ صَٰلِحًا فَلِنَفْسِهِۦ وَمَنْ أَسَآءَ فَعَلَيْهَا وَمَا رَبُّكَ بِظَلَّٰمٍ لِّلْعَبِيدِ|İyi iş yapan kendine, kötü yapan yine kendinedir, yoksa rabbın kullara zulümkâr değildir
+İsrâ|17|37|وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا إِنَّكَ لَن تَخْرِقَ ٱلْأَرْضَ وَلَن تَبْلُغَ ٱلْجِبَالَ طُولًا|Hem Yer yüzünde azametle yürüme, çünkü sen ne Arzı yırtabilirsin, ne de boyca dağlara yetişebilirsin
+Lokmân|31|18|وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ|Hem nâsa avurdunu şişirme ve Yer yüzünde çalımla yürüme, çünkü Allah, öğüngen kurulganın hiç birini sevmez
+Hac|22|77|يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱرْكَعُوا۟ وَٱسْجُدُوا۟ وَٱعْبُدُوا۟ رَبَّكُمْ وَٱفْعَلُوا۟ ٱلْخَيْرَ لَعَلَّكُمْ تُفْلِحُونَ|Ey o bütün iyman edenler, rükü' edin, secde edin, rabbınıza kulluk edin, hayır işleyin ki felâh bulabilesiniz
+Tâhâ|20|46|قَالَ لَا تَخَافَآ إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ|Korkmayın buyurdu: çünkü ben sizinle beraberim, işitirim ve görürüm
+Bakara|2|152|فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ|o halde anın beni, anayım sizi ve şükredin de bana nankörlük etmeyin
+Zâriyât|51|19|وَفِىٓ أَمْوَٰلِهِمْ حَقٌّ لِّلسَّآئِلِ وَٱلْمَحْرُومِ|Ve mallarında sâil ve mahrum için bir hak vardı
+A'râf|7|55|ٱدْعُوا۟ رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً إِنَّهُۥ لَا يُحِبُّ ٱلْمُعْتَدِينَ|Rabbınıza yalvara yalvara ve için için dua edin ki her halde o haddi aşanları sevmez
+Nisâ|4|28|يُرِيدُ ٱللَّهُ أَن يُخَفِّفَ عَنكُمْ وَخُلِقَ ٱلْإِنسَٰنُ ضَعِيفًا|Allah sizden ağır teklifleri hafifletmek istiyor, öyleya İnsan zaiyf yaradılmıştır
+İnşirâh|94|5|فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا|Demek ki zorlukla beraber bir kolaylık var
+Câsiye|45|15|مَنْ عَمِلَ صَٰلِحًا فَلِنَفْسِهِۦ وَمَنْ أَسَآءَ فَعَلَيْهَا ثُمَّ إِلَىٰ رَبِّكُمْ تُرْجَعُونَ|Her kim iyi bir iş yaparsa kendi lehine, her kim de kötü yaparsa kendi aleyhinedir, sonra hep döndürülüp rabbınıza götürüleceksiniz
+Âl-i İmrân|3|31|قُلْ إِن كُنتُمْ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِى يُحْبِبْكُمُ ٱللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ وَٱللَّهُ غَفُورٌ رَّحِيمٌ|De ki: eğer siz Allahı seviyorsanız hemen bana uyun ki Allah da sizleri sevsin ve suçlarınızı mağfiretle örtsün, Allah gafurdur, rahîmdır
+A'râf|7|204|وَإِذَا قُرِئَ ٱلْقُرْءَانُ فَٱسْتَمِعُوا۟ لَهُۥ وَأَنصِتُوا۟ لَعَلَّكُمْ تُرْحَمُونَ|Kur'an okunduğu zaman da hemen onu dinleyin ve susun gerek ki rahmete erdirilirsiniz
+Hicr|15|9|إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ|Şüphe yok o zikri biz indirdik biz, her halde biz onu muhafaza da edeceğiz
+Duhâ|93|11|وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ|Fakat rabbının ni'metinî anlat da anlat
+Cuma|62|10|فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًا لَّعَلَّكُمْ تُفْلِحُونَ|Sonra da namaz kılındımı Yer yüzünde dağılın da Allahın fazlından nasîb arayın ve Allahı çok zikredin ki felâh bulabilesiniz
+Alak|96|5|عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ|O insana bilmediği şeyleri öğretti
+Meryem|19|96|إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ سَيَجْعَلُ لَهُمُ ٱلرَّحْمَٰنُ وُدًّا|İyman edip salih işler yapanlar muhakkak, rahman onlar için bir meveddet (bir sevgi) verecek gönüllere sevdirecektir
+Zilzâl|99|7|فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ|Ki her kim zerre mıkdarı bir hayır işlerse onu görecek
+Tevbe|9|119|يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَكُونُوا۟ مَعَ ٱلصَّٰدِقِينَ|Ey o bütün iyman edenler! Allahtan korkun ve sadıklarla beraber olun
+Hicr|15|49|نَبِّئْ عِبَادِىٓ أَنِّىٓ أَنَا ٱلْغَفُورُ ٱلرَّحِيمُ|Haber ver kullarıma ki hakıkat ben, benim öyle gafur, öyle rahîm
+En'âm|6|162|قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ|Benim, de: cidden namazım, ıbadetlerim, hayatım, mematım hep rabbül'âlemîn olan Allâh içindir
+Nûh|71|10|فَقُلْتُ ٱسْتَغْفِرُوا۟ رَبَّكُمْ إِنَّهُۥ كَانَ غَفَّارًا|Gelin dedim: rabbınızın mağfiretini isteyin, çünkü, o, mağfireti çok bir gaffardır
+Duhâ|93|10|وَأَمَّا ٱلسَّآئِلَ فَلَا تَنْهَرْ|ve amma sâili azarlama
+Beled|90|4|لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِى كَبَدٍ|Hakikaten biz insanı bir meşakkat içinde yarattık
+Duhâ|93|3|مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ|veda' etmedi rabbın sana ve darılmadı
+Şûrâ|42|43|وَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنْ عَزْمِ ٱلْأُمُورِ|Her kim de sabreder suç örterse işte o azmolunacak umurdandır
+Nasr|110|3|فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ إِنَّهُۥ كَانَ تَوَّابًۢا|Artık tesbîh et Rabbına hamdiyle ve mağfiretini dile, muhakkak ki o bir tevvab bulunuyor
+Ra'd|13|28|ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ|Onlar ki iyman etmişlerdir ve kalbleri Allahın zikri ile yatışır, evet Allahın zikriyledir ki kalbler yatışır
+Kalem|68|4|وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ|Ve her halde sen pek büyük bir ahlâk üzerindesin
+Ahzâb|33|70|يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَقُولُوا۟ قَوْلًا سَدِيدًا|Ey o bütün iyman edenler Allahdan korkun ve sağlam söz söyleyin
+Enbiyâ|21|107|وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةً لِّلْعَٰلَمِينَ|Ve seni sâde âlemîne rahmet olarak göndermişizdir
+Necm|53|39|وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ|Doğrusu insanın sa'yinden başkası kendinin değil
+Duhâ|93|4|وَلَلْـَٔاخِرَةُ خَيْرٌ لَّكَ مِنَ ٱلْأُولَىٰ|ve her halde sonu senin için önünden daha hayırlı
+İnşirâh|94|8|وَإِلَىٰ رَبِّكَ فَٱرْغَب|Ve ancak rabbına rağbet et, hep ona doğrul
+Ankebût|29|57|كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ ثُمَّ إِلَيْنَا تُرْجَعُونَ|Her nefis, ölümü tadacak, sonra döndürülüp bize getirileceksiniz
+Ahzâb|33|41|يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًا كَثِيرًا|Ey o bütün iyman edenler! Allahı çok anış anın
+En'âm|6|103|لَّا تُدْرِكُهُ ٱلْأَبْصَٰرُ وَهُوَ يُدْرِكُ ٱلْأَبْصَٰرَ وَهُوَ ٱللَّطِيفُ ٱلْخَبِيرُ|onu gözler idrâk etmez, gözleri o idrâk eder, öyle lâtif öyle habîr o
+Tâhâ|20|14|إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ|Hakıkaten benim ben Allah, benden başka ilâh yok. Onun için bana ıbadet et ve zikrim için namaz kıl.
+Nûr|24|52|وَمَن يُطِعِ ٱللَّهَ وَرَسُولَهُۥ وَيَخْشَ ٱللَّهَ وَيَتَّقْهِ فَأُو۟لَٰٓئِكَ هُمُ ٱلْفَآئِزُونَ|Ve her kim Allaha ve Resulüne itaat eyler ve Allaha haşyet besler ve ona korunursa işte murada irecek olanlar bunlardır
+Duhâ|93|9|فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ|Öyle ise amma yetîme kahretme
+Nisâ|4|106|وَٱسْتَغْفِرِ ٱللَّهَ إِنَّ ٱللَّهَ كَانَ غَفُورًا رَّحِيمًا|Ve Allaha istiğfar eyle, çünkü Allah gafur, rahîm bulunuyor
+Tîn|95|4|لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ|Ki biz insanı en güzel bir biçimde yarattık
+Zâriyât|51|56|وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ|Ve ben, Cinn-ü İnsi ancak bana kulluk etsinler diye yarattım
+İsrâ|17|81|وَقُلْ جَآءَ ٱلْحَقُّ وَزَهَقَ ٱلْبَٰطِلُ إِنَّ ٱلْبَٰطِلَ كَانَ زَهُوقًا|Ve de ki: hak geldi bâtıl zevale erdi hakıkaten bâtıl pek zavallıdır
+Kehf|18|46|ٱلْمَالُ وَٱلْبَنُونَ زِينَةُ ٱلْحَيَوٰةِ ٱلدُّنْيَا وَٱلْبَٰقِيَٰتُ ٱلصَّٰلِحَٰتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا|o mal ve oğullar Dünya hayatın ziynetidir, bâkı kalacak salih ameller ise Rabbının ındinde sevabca da hayırlıdır, emelce de hayırlıdır
+Duhâ|93|5|وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ|ve ileride rabbın sana atâ edecek öyle atâ edecek ki rızaya ereceksin
+Tegâbün|64|11|مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذْنِ ٱللَّهِ وَمَن يُؤْمِنۢ بِٱللَّهِ يَهْدِ قَلْبَهُۥ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌ|Allahın izni olmayınca hiç bir musîbet isabet etmez, her kim de Allaha iyman ederse o onun kalbine hidayet verir, ve Allah her şey'i bilir
+İnsân|76|8|وَيُطْعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا|Miskîne, yetîme, esire seve seve yemek yedirirler
+Ankebût|29|69|وَٱلَّذِينَ جَٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ|Bizim uğurumuzda mücahede edenlere gelince elbette biz onlara yollarımızı gösteririz ve şübhesiz ki Allah her halde muhsinlerle beraberdir
+Nisâ|4|40|إِنَّ ٱللَّهَ لَا يَظْلِمُ مِثْقَالَ ذَرَّةٍ وَإِن تَكُ حَسَنَةً يُضَٰعِفْهَا وَيُؤْتِ مِن لَّدُنْهُ أَجْرًا عَظِيمًا|Her halde Allah zerre miskali zulmetmez ve eğer bir hasene olursa onu kat kat artırır bir de tarafından azîm bir ecir verir
+İnşirâh|94|7|فَإِذَا فَرَغْتَ فَٱنصَبْ|O halde boşaldın mı yine kalk yorul
+Ahzâb|33|3|وَتَوَكَّلْ عَلَى ٱللَّهِ وَكَفَىٰ بِٱللَّهِ وَكِيلًا|Ve Allaha tevekkül (ı'timad) kıl ki vekîl Allah yeter
+İsrâ|17|36|وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًا|Bir de hiç bilmediğin bir şey'in ardınca gitme, çünkü kulak, göz, gönül, bunların her biri ondan mes'ul bulunuyor
+Nisâ|4|110|وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُۥ ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًا رَّحِيمًا|Halbuki kim bir kötülük yapar veya nefsine zulm eder de sonra Allahın mağfiretine sığınırsa Allahı bir gafur, rahîm bulur
+Şuarâ|26|80|وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ|Hastalandığım vakıt da bana o şifa verir
+Hucurât|49|10|إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ|Mü'minler ancak kardeştirler: onun için iki kardeşinizin aralarını düzeltin ve Allahdan korkun ki rahmete şayan olasınız
+Yûnus|10|62|أَلَآ إِنَّ أَوْلِيَآءَ ٱللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ|Uyan! ki Allahın evliyası ne üzerlerine korku vardır ne de onlar mahzun olurlar
+Furkân|25|63|وَعِبَادُ ٱلرَّحْمَٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ ٱلْجَٰهِلُونَ قَالُوا۟ سَلَٰمًا|Ve o Rahmânın kulları: onlar ki Arzın üzerinde mülayemetle yürürler ve cahiller kendilerine lâf attığı vakıt selâmetle... derler

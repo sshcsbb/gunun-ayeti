@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zemin">@color/koyu_zemin</color>
+    <color name="kenar">@color/koyu_kenar</color>
+    <color name="arapca">@color/koyu_arapca</color>
+    <color name="metin">@color/koyu_metin</color>
+    <color name="vurgu">@color/koyu_vurgu</color>
+</resources>
